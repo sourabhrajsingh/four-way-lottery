@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.19;
 
-import {IReceiverTemplate} from "../IReceiverTemplate.sol";
+import {IReceiverTemplate} from "../src/IReceiverTemplate.sol";
 
 contract FourWayLotteryConsumer is IReceiverTemplate {
     // --- Structs ---
