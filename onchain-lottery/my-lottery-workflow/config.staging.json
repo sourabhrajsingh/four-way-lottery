@@ -1,0 +1,12 @@
+{
+  "schedule": "*/30 * * * * *",
+  "apiUrl": "https://api.mathjs.org/v4/?expr=randomInt(0,4)",
+  "gasLimit": "500000",
+  "evms": [
+    {
+      "storageAddress": "",
+      "lotteryAddress": "",
+      "chainName": "ethereum-testnet-sepolia"
+    }
+  ]
+}
